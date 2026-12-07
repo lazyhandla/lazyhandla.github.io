@@ -439,6 +439,17 @@ footer a{color:var(--muted)}
 .pull .tie b span{color:var(--brand-blue)}
 @media (max-width:734px){.quote{padding:56px 0 64px}}
 .t-day{margin:-6px 0 10px;color:var(--accent);font-weight:700;font-size:15px}
+.apps-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;max-width:1040px;margin:0 auto}
+@media (max-width:900px){.apps-grid{grid-template-columns:1fr;max-width:520px}}
+.app-card{background:var(--alt);border-radius:22px;padding:28px 24px;display:flex;flex-direction:column;align-items:flex-start;text-align:left}
+.app-card img{width:76px;height:76px;border-radius:18px;box-shadow:0 0 0 1px var(--shot-line),0 4px 12px rgba(0,0,0,.08)}
+.app-card .app-tag{margin-top:18px;font-size:14px;font-weight:600;color:var(--ok)}
+.app-card .app-tag.soon{color:var(--orange)}
+.app-card h3{margin:4px 0 8px;font-size:22px;font-weight:700;letter-spacing:-.03em}
+.app-card p{margin:0 0 22px;color:var(--muted);font-size:16px;line-height:1.55;flex:1}
+.app-card .btn{font-size:16px;padding:11px 22px}
+@media (max-width:734px){.nav-links .nav-apps{display:none}}
+.app-card .btn[aria-disabled="true"]{background:transparent;color:var(--faint);border-color:var(--line);cursor:default}
 </style>
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -451,6 +462,7 @@ footer a{color:var(--muted)}
     <a href="#pricing">가격</a>
     <a href="#cost">비용</a>
     <a href="#free">무료 프로그램</a>
+    <a class="nav-apps" href="#apps">앱</a>
     <a class="nav-cta" href="#apply">무료 상담</a>
   </div>
 </div></nav>
@@ -723,6 +735,37 @@ footer a{color:var(--muted)}
         </ul>
       </div>
     </details>
+</div></section>
+
+<!-- 4c. 아이폰 앱 -->
+<section id="apps"><div class="wrap">
+  <div class="head center">
+    <h2>아이폰 앱도 만들어요.</h2>
+    <p class="lead">LazyHand가 직접 만들어 App Store에 올린 앱이에요.</p>
+  </div>
+  <div class="apps-grid">
+    <div class="app-card">
+      <img src="img/apps/lazyhand.jpg" width="76" height="76" alt="LazyHand 구인광고 앱 아이콘" loading="lazy" decoding="async">
+      <span class="app-tag">App Store 무료</span>
+      <h3>LazyHand 구인광고</h3>
+      <p>한 번 써둔 라디오코리아 구인광고를 정한 시간마다 다시 올려줘요. 휴대폰을 꺼도 돼요.</p>
+      <a class="btn" href="https://apps.apple.com/app/id6821180458" target="_blank" rel="noopener">App Store에서 보기</a>
+    </div>
+    <div class="app-card">
+      <img src="img/apps/loopshow.jpg" width="76" height="76" alt="Loop Show 앱 아이콘" loading="lazy" decoding="async">
+      <span class="app-tag">App Store 무료</span>
+      <h3>Loop Show</h3>
+      <p>아이폰·아이패드 사진 앨범을 전체 화면 슬라이드쇼로 계속 틀어줘요. 매장 화면이나 디지털 액자로 좋아요.</p>
+      <a class="btn" href="https://apps.apple.com/us/app/loop-show/id6833708949" target="_blank" rel="noopener">App Store에서 보기</a>
+    </div>
+    <div class="app-card">
+      <img src="img/apps/taptone.jpg" width="76" height="76" alt="TapTone 벨소리 앱 아이콘" loading="lazy" decoding="async">
+      <span class="app-tag soon">출시 준비 중</span>
+      <h3>TapTone 벨소리 메이커</h3>
+      <p>좋아하는 영상에서 원하는 구간만 골라 아이폰 벨소리로 바로 만들어요.</p>
+      <span class="btn" aria-disabled="true">곧 출시</span>
+    </div>
+  </div>
 </div></section>
 
 <!-- 5. 연결 프로그램 -->
